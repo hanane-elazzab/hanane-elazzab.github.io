@@ -104,6 +104,10 @@ nav{gap:12px}.links{gap:clamp(12px,1.6vw,22px)}.links a{white-space:nowrap}
 /* Longueurs de textes différentes : pas de débordement */
 .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
 .card,.step p,.step li,.tl li,.chip,.bey span{overflow-wrap:anywhere}
+/* Centrer le texte de l'accueil */
+#hero{align-items:center;text-align:center}
+#hero .tag,#hero .sub{margin-inline:auto}
+#hero .btns{justify-content:center}
 .tabs button{min-height:44px}.tabs button:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 .shot-img{height:auto}
 @media(max-width:640px){section{padding:84px 5vw}.about .card:nth-child(2),.about .card:nth-child(4){margin-top:0}.tl h3{font-size:22px}.bey span{padding:8px 16px}}
